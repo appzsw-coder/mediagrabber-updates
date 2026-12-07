@@ -1,15 +1,15 @@
 {
-  "latest": "0.2.0",
+  "latest": "0.3.0",
   "date": "2026-12-07",
   "url": "https://github.com/appzsw-coder/mediagrabber-updates#readme",
   "notes": {
-    "en": "Pro Mode with the Companion: YouTube in every quality with playlists, SoundCloud, HLS/DASH streams, audio extraction (MP3/M4A/OPUS/FLAC/WAV), presets, save anywhere, yt-dlp update.",
-    "ar": "الوضع الاحترافي مع البرنامج المساعد: يوتيوب بكل الجودات مع قوائم التشغيل، وساوندكلاود، وبث HLS/DASH، واستخراج الصوت (MP3/M4A/OPUS/FLAC/WAV)، وإعدادات جاهزة، والحفظ في أي مجلد، وتحديث yt-dlp."
+    "en": "X, Facebook and Instagram (videos, Reels, Stories, whole posts) through the Companion, and an opt-in \"Use my login\" for private, age-restricted or sign-in content. Update the Companion to 0.3.0 too.",
+    "ar": "X وفيسبوك وانستجرام (فيديوهات وريلز وقصص ومنشورات كاملة) عبر البرنامج المساعد، وخيار «استخدم تسجيل دخولي» الاختياري للمحتوى الخاص أو المقيد بالعمر أو الذي يحتاج تسجيل دخول. حدّث البرنامج المساعد إلى 0.3.0 أيضًا."
   },
-  "minCompanion": "0.2.0",
+  "minCompanion": "0.3.0",
   "sha256": {
-    "MediaGrabber-v0.2.0-extension.zip": "46d055165fe97e845aac0efc0c17fb20487385369016db34ec4d2544943320e2",
-    "MediaGrabber-Companion-v0.2.0-linux-x64.zip": "7d026e5efe8e5ed41c409e707831c49edabbfeb2c9a14d374a7bcaa952729ab9",
-    "MediaGrabber-Companion-v0.2.0-windows-x64.zip": "d836962808008174885bff274003d564f7dec0006b89f3b5c4f87d7d33b3aef7"
+    "MediaGrabber-v0.3.0-extension.zip": "93663b850723e958d9a70f12cc4325eb1c19cc7d873ad547bbd9dd363f6fe8ae",
+    "MediaGrabber-Companion-v0.3.0-linux-x64.zip": "1d2c784a1822362313136282fec0bb0bc4c500ebf16ab09cf7f12feec496b2e4",
+    "MediaGrabber-Companion-v0.3.0-windows-x64.zip": "1bdca875ac371c4aaaa6ee529d84b6b5113ebcf3fb032f91e9dadc4196c90428"
   }
 }
