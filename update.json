@@ -1,15 +1,15 @@
 {
-  "latest": "0.4.0",
+  "latest": "0.5.0",
   "date": "2026-12-07",
   "url": "https://github.com/appzsw-coder/mediagrabber-updates#readme",
   "notes": {
-    "en": "Power tools: GIF maker, trim, subtitles, split by chapters, SponsorBlock, live recording, ZIP/PDF packing, advanced filters, queue order, folder rules, AVIF and a health report. Update the Companion to 0.4.0 too.",
-    "ar": "أدوات متقدمة: صانع GIF، وقص المقاطع، والترجمة، والتقسيم حسب الفصول، وSponsorBlock، وتسجيل البث المباشر، وحزم ZIP وPDF، وفلاتر متقدمة، وترتيب الطابور، وقواعد المجلدات، وصيغة AVIF، وتقرير الصحة. حدّث البرنامج المساعد إلى 0.4.0 أيضًا."
+    "en": "Easier to use: side panel, basket and watch mode, optional download buttons over videos and images, command palette (Ctrl+K), the mg keyword in the address bar, a first-run tour and a user guide in English and Arabic, statistics, image colours and reverse image search, main colour, compact layout and text size. Companion 0.4.0 keeps working.",
+    "ar": "أسهل في الاستخدام: لوحة جانبية، وسلة ووضع مراقبة، وأزرار تحميل اختيارية فوق الفيديو والصور، ولوحة أوامر (Ctrl+K)، والكلمة mg في شريط العنوان، وجولة تعريفية ودليل استخدام بالعربية والإنجليزية، وإحصائيات، وألوان الصورة والبحث العكسي عنها، واللون الأساسي والعرض المضغوط وحجم النص. البرنامج المساعد 0.4.0 يظل يعمل."
   },
   "minCompanion": "0.4.0",
   "sha256": {
-    "MediaGrabber-v0.4.0-extension.zip": "159388d3f4289c5bcadb4ec3e6f9eba8f21a47af2cdb9a4f3e8feaa1a6853c45",
-    "MediaGrabber-Companion-v0.4.0-linux-x64.zip": "52f9682f075004ad24716dd677a780256bc66e3894de9b63d27aa3ac097ab7c2",
-    "MediaGrabber-Companion-v0.4.0-windows-x64.zip": "846126cb7cb244868bca20cc504d5da9ebad55bb57ffa0ed67f3c315e03c7688"
+    "MediaGrabber-v0.5.0-extension.zip": "d5ff35c6eca4552f14b0699d10f1f66eb69e5d64a6b301dbcfca017e13f57116",
+    "MediaGrabber-Companion-v0.5.0-linux-x64.zip": "c3ee6e0793bf8345a8e3619101fca496d15eac4d7e5b8701d9f465fd5656ddfa",
+    "MediaGrabber-Companion-v0.5.0-windows-x64.zip": "4a7bd0e38d7088a62d68d8ef961edf3a9d37c5cfa70638f7f9fac5fffa134c25"
   }
 }
