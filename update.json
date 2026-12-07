@@ -1,15 +1,15 @@
 {
-  "latest": "0.3.0",
+  "latest": "0.4.0",
   "date": "2026-12-07",
   "url": "https://github.com/appzsw-coder/mediagrabber-updates#readme",
   "notes": {
-    "en": "X, Facebook and Instagram (videos, Reels, Stories, whole posts) through the Companion, and an opt-in \"Use my login\" for private, age-restricted or sign-in content. Update the Companion to 0.3.0 too.",
-    "ar": "X وفيسبوك وانستجرام (فيديوهات وريلز وقصص ومنشورات كاملة) عبر البرنامج المساعد، وخيار «استخدم تسجيل دخولي» الاختياري للمحتوى الخاص أو المقيد بالعمر أو الذي يحتاج تسجيل دخول. حدّث البرنامج المساعد إلى 0.3.0 أيضًا."
+    "en": "Power tools: GIF maker, trim, subtitles, split by chapters, SponsorBlock, live recording, ZIP/PDF packing, advanced filters, queue order, folder rules, AVIF and a health report. Update the Companion to 0.4.0 too.",
+    "ar": "أدوات متقدمة: صانع GIF، وقص المقاطع، والترجمة، والتقسيم حسب الفصول، وSponsorBlock، وتسجيل البث المباشر، وحزم ZIP وPDF، وفلاتر متقدمة، وترتيب الطابور، وقواعد المجلدات، وصيغة AVIF، وتقرير الصحة. حدّث البرنامج المساعد إلى 0.4.0 أيضًا."
   },
-  "minCompanion": "0.3.0",
+  "minCompanion": "0.4.0",
   "sha256": {
-    "MediaGrabber-v0.3.0-extension.zip": "93663b850723e958d9a70f12cc4325eb1c19cc7d873ad547bbd9dd363f6fe8ae",
-    "MediaGrabber-Companion-v0.3.0-linux-x64.zip": "1d2c784a1822362313136282fec0bb0bc4c500ebf16ab09cf7f12feec496b2e4",
-    "MediaGrabber-Companion-v0.3.0-windows-x64.zip": "1bdca875ac371c4aaaa6ee529d84b6b5113ebcf3fb032f91e9dadc4196c90428"
+    "MediaGrabber-v0.4.0-extension.zip": "159388d3f4289c5bcadb4ec3e6f9eba8f21a47af2cdb9a4f3e8feaa1a6853c45",
+    "MediaGrabber-Companion-v0.4.0-linux-x64.zip": "52f9682f075004ad24716dd677a780256bc66e3894de9b63d27aa3ac097ab7c2",
+    "MediaGrabber-Companion-v0.4.0-windows-x64.zip": "846126cb7cb244868bca20cc504d5da9ebad55bb57ffa0ed67f3c315e03c7688"
   }
 }
