@@ -1,0 +1,12 @@
+{
+  "latest": "0.1.1",
+  "date": "2026-12-07",
+  "url": "https://github.com/appzsw-coder/mediagrabber-updates#readme",
+  "notes": {
+    "en": "17 new features and 83 fixes: frames and shadow DOM scanning, deep scan, auto-retry, export, undo, backup.",
+    "ar": "17 ميزة جديدة و83 إصلاحًا: فحص الإطارات و Shadow DOM، والفحص العميق، وإعادة المحاولة التلقائية، والتصدير، والتراجع، والنسخ الاحتياطي."
+  },
+  "sha256": {
+    "MediaGrabber-v0.1.1-extension.zip": "bf9c7f6f96ccb32adee6b4f0fa583fff236ac5ebe9492b44b560b640b7bb9d0a"
+  }
+}
