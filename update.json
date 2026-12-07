@@ -1,12 +1,15 @@
 {
-  "latest": "0.1.1",
+  "latest": "0.2.0",
   "date": "2026-12-07",
   "url": "https://github.com/appzsw-coder/mediagrabber-updates#readme",
   "notes": {
-    "en": "17 new features and 83 fixes: frames and shadow DOM scanning, deep scan, auto-retry, export, undo, backup.",
-    "ar": "17 ميزة جديدة و83 إصلاحًا: فحص الإطارات و Shadow DOM، والفحص العميق، وإعادة المحاولة التلقائية، والتصدير، والتراجع، والنسخ الاحتياطي."
+    "en": "Pro Mode with the Companion: YouTube in every quality with playlists, SoundCloud, HLS/DASH streams, audio extraction (MP3/M4A/OPUS/FLAC/WAV), presets, save anywhere, yt-dlp update.",
+    "ar": "الوضع الاحترافي مع البرنامج المساعد: يوتيوب بكل الجودات مع قوائم التشغيل، وساوندكلاود، وبث HLS/DASH، واستخراج الصوت (MP3/M4A/OPUS/FLAC/WAV)، وإعدادات جاهزة، والحفظ في أي مجلد، وتحديث yt-dlp."
   },
+  "minCompanion": "0.2.0",
   "sha256": {
-    "MediaGrabber-v0.1.1-extension.zip": "bf9c7f6f96ccb32adee6b4f0fa583fff236ac5ebe9492b44b560b640b7bb9d0a"
+    "MediaGrabber-v0.2.0-extension.zip": "46d055165fe97e845aac0efc0c17fb20487385369016db34ec4d2544943320e2",
+    "MediaGrabber-Companion-v0.2.0-linux-x64.zip": "7d026e5efe8e5ed41c409e707831c49edabbfeb2c9a14d374a7bcaa952729ab9",
+    "MediaGrabber-Companion-v0.2.0-windows-x64.zip": "d836962808008174885bff274003d564f7dec0006b89f3b5c4f87d7d33b3aef7"
   }
 }
