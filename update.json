@@ -1,15 +1,15 @@
 {
-  "latest": "0.6.0",
+  "latest": "0.7.0",
   "date": "2026-12-08",
   "url": "https://github.com/appzsw-coder/mediagrabber-updates#readme",
   "notes": {
-    "en": "Playlists, channels, YouTube Mixes and SoundCloud sets (this video, the whole list, or pick by name), a quality window over any video or audio, players from other sites and links in page data found, HLS/DASH qualities, \"Why?\" for empty results, sizes before download, clear file names, quality remembered per site, expired links refreshed, Test my setup and automatic yt-dlp updates. No new permissions; Companion 0.4.0 keeps working, 0.6.0 recommended.",
-    "ar": "قوائم التشغيل والقنوات والـ Mix في يوتيوب ومجموعات ساوندكلاود (هذا الفيديو، أو القائمة كلها، أو الاختيار بالاسم)، ونافذة جودات فوق أي فيديو أو صوت، واكتشاف المشغلات من مواقع أخرى والروابط داخل بيانات الصفحة، وجودات HLS/DASH، وزر «لماذا؟» عند عدم ظهور شيء، والأحجام قبل التحميل، وأسماء ملفات واضحة، وتذكّر الجودة لكل موقع، وتجديد الروابط المنتهية، واختبار الإعداد والتحديث التلقائي لـ yt-dlp. بدون صلاحيات جديدة؛ البرنامج المساعد 0.4.0 يظل يعمل، ويُنصح بـ 0.6.0."
+    "en": "Finds more (sound without a player, closed page parts, blank frames, videos loaded in pieces, podcast/RSS feeds), Add links (up to 500 at once), Convert… a finished download to MP3, MP4, a smaller video or picture, audio language and cover in the Pro window, Cover / Snapshot / Small window in the quality window, Alt+Shift+S for what is under the mouse, stream preview, and \"Never read these sites\". No new permissions; Companion 0.4.0 keeps working, 0.7.0 recommended.",
+    "ar": "يجد أكثر (الصوت بدون مشغل، وأجزاء الصفحة المغلقة، والإطارات الفارغة، والفيديوهات التي تُحمّل على أجزاء، وخلاصات البودكاست RSS)، و«إضافة روابط» (حتى 500 مرة واحدة)، و«تحويل…» لتحميل منتهٍ إلى MP3 أو MP4 أو فيديو أو صورة أصغر، ولغة الصوت والغلاف في النافذة الاحترافية، و«الغلاف» و«لقطة» و«نافذة صغيرة» في نافذة الجودات، وAlt+Shift+S لما تحت مؤشر الماوس، ومعاينة البث، و«لا تقرأ هذه المواقع أبدًا». بدون صلاحيات جديدة؛ البرنامج المساعد 0.4.0 يظل يعمل، ويُنصح بـ 0.7.0."
   },
   "minCompanion": "0.4.0",
   "sha256": {
-    "MediaGrabber-v0.6.0-extension.zip": "85b1ddf7a31f447f14ae6a4985d7ac2baf674b453e15d8a6b0e7931ab9227077",
-    "MediaGrabber-Companion-v0.6.0-linux-x64.zip": "72e44b5317efc686f949620d5f07c68108ec581a2615cdf2c7a3c82015d26c39",
-    "MediaGrabber-Companion-v0.6.0-windows-x64.zip": "7e66aa6b64da11aaa0a07ce39a3a4b5dea5d8e88755ca51c15a10af9fede91bc"
+    "MediaGrabber-v0.7.0-extension.zip": "a0d4aa533b6f0117dede8b5ae440a544d151f4e79b47eb5a225f5051153453ee",
+    "MediaGrabber-Companion-v0.7.0-linux-x64.zip": "7f295a7b627c193907482c1e259ccb8aafc40be91d6f5458b9b29f4f99174c44",
+    "MediaGrabber-Companion-v0.7.0-windows-x64.zip": "f6f3aca77e26f3bea04b4ba73dd77f9d8070ea9280d3880d05ce0bf639624e03"
   }
 }
