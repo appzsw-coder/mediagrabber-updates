@@ -1,15 +1,15 @@
 {
-  "latest": "0.5.0",
-  "date": "2026-12-07",
+  "latest": "0.6.0",
+  "date": "2026-12-08",
   "url": "https://github.com/appzsw-coder/mediagrabber-updates#readme",
   "notes": {
-    "en": "Easier to use: side panel, basket and watch mode, optional download buttons over videos and images, command palette (Ctrl+K), the mg keyword in the address bar, a first-run tour and a user guide in English and Arabic, statistics, image colours and reverse image search, main colour, compact layout and text size. Companion 0.4.0 keeps working.",
-    "ar": "أسهل في الاستخدام: لوحة جانبية، وسلة ووضع مراقبة، وأزرار تحميل اختيارية فوق الفيديو والصور، ولوحة أوامر (Ctrl+K)، والكلمة mg في شريط العنوان، وجولة تعريفية ودليل استخدام بالعربية والإنجليزية، وإحصائيات، وألوان الصورة والبحث العكسي عنها، واللون الأساسي والعرض المضغوط وحجم النص. البرنامج المساعد 0.4.0 يظل يعمل."
+    "en": "Playlists, channels, YouTube Mixes and SoundCloud sets (this video, the whole list, or pick by name), a quality window over any video or audio, players from other sites and links in page data found, HLS/DASH qualities, \"Why?\" for empty results, sizes before download, clear file names, quality remembered per site, expired links refreshed, Test my setup and automatic yt-dlp updates. No new permissions; Companion 0.4.0 keeps working, 0.6.0 recommended.",
+    "ar": "قوائم التشغيل والقنوات والـ Mix في يوتيوب ومجموعات ساوندكلاود (هذا الفيديو، أو القائمة كلها، أو الاختيار بالاسم)، ونافذة جودات فوق أي فيديو أو صوت، واكتشاف المشغلات من مواقع أخرى والروابط داخل بيانات الصفحة، وجودات HLS/DASH، وزر «لماذا؟» عند عدم ظهور شيء، والأحجام قبل التحميل، وأسماء ملفات واضحة، وتذكّر الجودة لكل موقع، وتجديد الروابط المنتهية، واختبار الإعداد والتحديث التلقائي لـ yt-dlp. بدون صلاحيات جديدة؛ البرنامج المساعد 0.4.0 يظل يعمل، ويُنصح بـ 0.6.0."
   },
   "minCompanion": "0.4.0",
   "sha256": {
-    "MediaGrabber-v0.5.0-extension.zip": "d5ff35c6eca4552f14b0699d10f1f66eb69e5d64a6b301dbcfca017e13f57116",
-    "MediaGrabber-Companion-v0.5.0-linux-x64.zip": "c3ee6e0793bf8345a8e3619101fca496d15eac4d7e5b8701d9f465fd5656ddfa",
-    "MediaGrabber-Companion-v0.5.0-windows-x64.zip": "4a7bd0e38d7088a62d68d8ef961edf3a9d37c5cfa70638f7f9fac5fffa134c25"
+    "MediaGrabber-v0.6.0-extension.zip": "85b1ddf7a31f447f14ae6a4985d7ac2baf674b453e15d8a6b0e7931ab9227077",
+    "MediaGrabber-Companion-v0.6.0-linux-x64.zip": "72e44b5317efc686f949620d5f07c68108ec581a2615cdf2c7a3c82015d26c39",
+    "MediaGrabber-Companion-v0.6.0-windows-x64.zip": "7e66aa6b64da11aaa0a07ce39a3a4b5dea5d8e88755ca51c15a10af9fede91bc"
   }
 }
