@@ -1,15 +1,15 @@
 {
-  "latest": "0.11.0",
+  "latest": "0.12.0",
   "date": "2026-12-27",
   "url": "https://github.com/appzsw-coder/mediagrabber-updates#readme",
   "notes": {
-    "en": "Follow channels, a message when a video appears, your own site rules, better deep scan, statistics over time.",
-    "ar": "متابعة القنوات، وتنبيه عند ظهور فيديو، وقواعدك الخاصة للمواقع، وفحص عميق أفضل، وإحصائيات عبر الوقت."
+    "en": "Fewer failed downloads, better file names, a quick floating button. Turn images, audio or video off or on. Record a video while it plays. Watch copied links. Update the Companion too.",
+    "ar": "فشل أقل في التحميل، وأسماء أوضح، وزر عائم سريع. أوقف الصور أو الصوت أو الفيديو أو شغّلها. سجّل الفيديو أثناء تشغيله. راقب الروابط المنسوخة. حدّث البرنامج المساعد أيضًا."
   },
   "minCompanion": "0.4.0",
   "sha256": {
-    "MediaGrabber-v0.11.0-extension.zip": "6139c9a89dff09c368ecc7a2266f09a3238096aa4313079a8ab1af96ae4871b7",
-    "MediaGrabber-Companion-v0.11.0-linux-x64.zip": "11d188b85ccb2afc92a1515fccf25bff3d5e4426c469581dcaba7c539bb855fc",
-    "MediaGrabber-Companion-v0.11.0-windows-x64.zip": "542ba8da4c5d3dd222c61b940ef58e737bc66e1814154155b07311abd821a0ba"
+    "MediaGrabber-v0.12.0-extension.zip": "079767b00cc4bc0b033e686ffd8a3819e641b8c81eed710d810da39590fd23f9",
+    "MediaGrabber-Companion-v0.12.0-linux-x64.zip": "dec777dacb8d6ff3312985541dc64459e95d99bcccb39fafec6c8cd9eaca1b72",
+    "MediaGrabber-Companion-v0.12.0-windows-x64.zip": "2a09e82470caa3cb5a452d13d6442683808a8044cb7a9b754b7b28a0b5817866"
   }
 }
