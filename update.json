@@ -1,15 +1,15 @@
 {
-  "latest": "0.8.0",
+  "latest": "0.9.0",
   "date": "2026-12-27",
   "url": "https://github.com/appzsw-coder/mediagrabber-updates#readme",
   "notes": {
-    "en": "Cleaner screens and shorter paths: a quick toolbar you can change, a popup with file pictures and one-click downloads, a main button that follows the page, paste a link to download, quality cards, downloads in parts and settings in tabs. No new permissions; Companion 0.4.0 keeps working.",
-    "ar": "شاشات أنظف وطريق أقصر: شريط أدوات سريع يمكنك تخصيصه، ونافذة صغيرة بصور الملفات وتحميل بضغطة، وزر رئيسي يتغير حسب الصفحة، ولصق رابط لتحميله، والجودات بطاقات، والتحميلات أقسام، والإعدادات تبويبات. بدون صلاحيات جديدة، والبرنامج المساعد 0.4.0 يظل يعمل."
+    "en": "Paste or drop links anywhere, drag a box to select, right-click menus, one-letter shortcuts, Undo instead of questions, ready settings.",
+    "ar": "الصق الروابط أو أفلتها في أي مكان، وحدد الملفات بالسحب، وقوائم بالزر الأيمن، واختصارات بحرف واحد، وتراجع بدل أسئلة التأكيد، وإعدادات جاهزة."
   },
   "minCompanion": "0.4.0",
   "sha256": {
-    "MediaGrabber-v0.8.0-extension.zip": "41ec602ad064779dc842a74461615f31e6c1bb1fb13331cfd989e1e73c544eb6",
-    "MediaGrabber-Companion-v0.8.0-linux-x64.zip": "9cec0ceffc2c9aad18f01cad3b4e251af7f776f4edaca7c6f18b7d7ddfa046e8",
-    "MediaGrabber-Companion-v0.8.0-windows-x64.zip": "3ea7c1bbb58fedcbfbb3222e52deaca946e980e5389b785cf51490139388f664"
+    "MediaGrabber-v0.9.0-extension.zip": "6378e8acf7b85882867b22593945e8fb5383c8f326526a479510761a64e399ca",
+    "MediaGrabber-Companion-v0.9.0-linux-x64.zip": "a0f5f3b462bf5f99d63c5f18835d67bf000ba9a3e2289678ea69329617030227",
+    "MediaGrabber-Companion-v0.9.0-windows-x64.zip": "91d9a036dda41d779db4cb0e9d28a0cf1b2636ee476e98a5d37543c2504af51f"
   }
 }
