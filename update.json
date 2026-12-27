@@ -1,15 +1,15 @@
 {
-  "latest": "0.9.0",
+  "latest": "0.10.0",
   "date": "2026-12-27",
   "url": "https://github.com/appzsw-coder/mediagrabber-updates#readme",
   "notes": {
-    "en": "Paste or drop links anywhere, drag a box to select, right-click menus, one-letter shortcuts, Undo instead of questions, ready settings.",
-    "ar": "الصق الروابط أو أفلتها في أي مكان، وحدد الملفات بالسحب، وقوائم بالزر الأيمن، واختصارات بحرف واحد، وتراجع بدل أسئلة التأكيد، وإعدادات جاهزة."
+    "en": "A library with pictures, download later or at night, drag to change the order, pause all, a site report and settings sync.",
+    "ar": "مكتبة بالصور، والتحميل لاحقًا أو في الليل، وترتيب بالسحب، وإيقاف الكل مؤقتًا، وبلاغ «الموقع لا يعمل»، ومزامنة الإعدادات."
   },
   "minCompanion": "0.4.0",
   "sha256": {
-    "MediaGrabber-v0.9.0-extension.zip": "6378e8acf7b85882867b22593945e8fb5383c8f326526a479510761a64e399ca",
-    "MediaGrabber-Companion-v0.9.0-linux-x64.zip": "a0f5f3b462bf5f99d63c5f18835d67bf000ba9a3e2289678ea69329617030227",
-    "MediaGrabber-Companion-v0.9.0-windows-x64.zip": "91d9a036dda41d779db4cb0e9d28a0cf1b2636ee476e98a5d37543c2504af51f"
+    "MediaGrabber-v0.10.0-extension.zip": "a3381d7bb33f7bd4ff9a46e4c346d0cbd3fef2b70c0417c6a27bbf3e87d3a673",
+    "MediaGrabber-Companion-v0.10.0-linux-x64.zip": "fb08b8949d79f608b4794c0b65bd4912b0772d91e7788e8523c23c8f048ebd2b",
+    "MediaGrabber-Companion-v0.10.0-windows-x64.zip": "25fc08f1baf12be944d1530c4ebf95d5263d65ae571b7bdaf42be97e8f84cac5"
   }
 }
