@@ -1,15 +1,15 @@
 {
-  "latest": "0.7.0",
-  "date": "2026-12-08",
+  "latest": "0.8.0",
+  "date": "2026-12-27",
   "url": "https://github.com/appzsw-coder/mediagrabber-updates#readme",
   "notes": {
-    "en": "Finds more (sound without a player, closed page parts, blank frames, videos loaded in pieces, podcast/RSS feeds), Add links (up to 500 at once), Convert… a finished download to MP3, MP4, a smaller video or picture, audio language and cover in the Pro window, Cover / Snapshot / Small window in the quality window, Alt+Shift+S for what is under the mouse, stream preview, and \"Never read these sites\". No new permissions; Companion 0.4.0 keeps working, 0.7.0 recommended.",
-    "ar": "يجد أكثر (الصوت بدون مشغل، وأجزاء الصفحة المغلقة، والإطارات الفارغة، والفيديوهات التي تُحمّل على أجزاء، وخلاصات البودكاست RSS)، و«إضافة روابط» (حتى 500 مرة واحدة)، و«تحويل…» لتحميل منتهٍ إلى MP3 أو MP4 أو فيديو أو صورة أصغر، ولغة الصوت والغلاف في النافذة الاحترافية، و«الغلاف» و«لقطة» و«نافذة صغيرة» في نافذة الجودات، وAlt+Shift+S لما تحت مؤشر الماوس، ومعاينة البث، و«لا تقرأ هذه المواقع أبدًا». بدون صلاحيات جديدة؛ البرنامج المساعد 0.4.0 يظل يعمل، ويُنصح بـ 0.7.0."
+    "en": "Cleaner screens and shorter paths: a quick toolbar you can change, a popup with file pictures and one-click downloads, a main button that follows the page, paste a link to download, quality cards, downloads in parts and settings in tabs. No new permissions; Companion 0.4.0 keeps working.",
+    "ar": "شاشات أنظف وطريق أقصر: شريط أدوات سريع يمكنك تخصيصه، ونافذة صغيرة بصور الملفات وتحميل بضغطة، وزر رئيسي يتغير حسب الصفحة، ولصق رابط لتحميله، والجودات بطاقات، والتحميلات أقسام، والإعدادات تبويبات. بدون صلاحيات جديدة، والبرنامج المساعد 0.4.0 يظل يعمل."
   },
   "minCompanion": "0.4.0",
   "sha256": {
-    "MediaGrabber-v0.7.0-extension.zip": "a0d4aa533b6f0117dede8b5ae440a544d151f4e79b47eb5a225f5051153453ee",
-    "MediaGrabber-Companion-v0.7.0-linux-x64.zip": "7f295a7b627c193907482c1e259ccb8aafc40be91d6f5458b9b29f4f99174c44",
-    "MediaGrabber-Companion-v0.7.0-windows-x64.zip": "f6f3aca77e26f3bea04b4ba73dd77f9d8070ea9280d3880d05ce0bf639624e03"
+    "MediaGrabber-v0.8.0-extension.zip": "41ec602ad064779dc842a74461615f31e6c1bb1fb13331cfd989e1e73c544eb6",
+    "MediaGrabber-Companion-v0.8.0-linux-x64.zip": "9cec0ceffc2c9aad18f01cad3b4e251af7f776f4edaca7c6f18b7d7ddfa046e8",
+    "MediaGrabber-Companion-v0.8.0-windows-x64.zip": "3ea7c1bbb58fedcbfbb3222e52deaca946e980e5389b785cf51490139388f664"
   }
 }
