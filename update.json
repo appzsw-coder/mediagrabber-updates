@@ -1,15 +1,15 @@
 {
-  "latest": "0.10.0",
+  "latest": "0.11.0",
   "date": "2026-12-27",
   "url": "https://github.com/appzsw-coder/mediagrabber-updates#readme",
   "notes": {
-    "en": "A library with pictures, download later or at night, drag to change the order, pause all, a site report and settings sync.",
-    "ar": "مكتبة بالصور، والتحميل لاحقًا أو في الليل، وترتيب بالسحب، وإيقاف الكل مؤقتًا، وبلاغ «الموقع لا يعمل»، ومزامنة الإعدادات."
+    "en": "Follow channels, a message when a video appears, your own site rules, better deep scan, statistics over time.",
+    "ar": "متابعة القنوات، وتنبيه عند ظهور فيديو، وقواعدك الخاصة للمواقع، وفحص عميق أفضل، وإحصائيات عبر الوقت."
   },
   "minCompanion": "0.4.0",
   "sha256": {
-    "MediaGrabber-v0.10.0-extension.zip": "a3381d7bb33f7bd4ff9a46e4c346d0cbd3fef2b70c0417c6a27bbf3e87d3a673",
-    "MediaGrabber-Companion-v0.10.0-linux-x64.zip": "fb08b8949d79f608b4794c0b65bd4912b0772d91e7788e8523c23c8f048ebd2b",
-    "MediaGrabber-Companion-v0.10.0-windows-x64.zip": "25fc08f1baf12be944d1530c4ebf95d5263d65ae571b7bdaf42be97e8f84cac5"
+    "MediaGrabber-v0.11.0-extension.zip": "6139c9a89dff09c368ecc7a2266f09a3238096aa4313079a8ab1af96ae4871b7",
+    "MediaGrabber-Companion-v0.11.0-linux-x64.zip": "11d188b85ccb2afc92a1515fccf25bff3d5e4426c469581dcaba7c539bb855fc",
+    "MediaGrabber-Companion-v0.11.0-windows-x64.zip": "542ba8da4c5d3dd222c61b940ef58e737bc66e1814154155b07311abd821a0ba"
   }
 }
