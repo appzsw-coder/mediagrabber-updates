@@ -1,15 +1,15 @@
 {
-  "latest": "0.12.0",
+  "latest": "0.13.0",
   "date": "2026-12-27",
   "url": "https://github.com/appzsw-coder/mediagrabber-updates#readme",
   "notes": {
-    "en": "Fewer failed downloads, better file names, a quick floating button. Turn images, audio or video off or on. Record a video while it plays. Watch copied links. Update the Companion too.",
-    "ar": "فشل أقل في التحميل، وأسماء أوضح، وزر عائم سريع. أوقف الصور أو الصوت أو الفيديو أو شغّلها. سجّل الفيديو أثناء تشغيله. راقب الروابط المنسوخة. حدّث البرنامج المساعد أيضًا."
+    "en": "New name Savit; one-button Companion; floating button on 27 social sites; whole playlists; a library that plays and manages files.",
+    "ar": "اسم جديد Savit، وزر واحد للبرنامج المساعد، والزر العائم على 27 موقعًا، وتحميل القوائم كاملة، ومكتبة تشغّل ملفاتك وتديرها."
   },
   "minCompanion": "0.4.0",
   "sha256": {
-    "MediaGrabber-v0.12.0-extension.zip": "079767b00cc4bc0b033e686ffd8a3819e641b8c81eed710d810da39590fd23f9",
-    "MediaGrabber-Companion-v0.12.0-linux-x64.zip": "dec777dacb8d6ff3312985541dc64459e95d99bcccb39fafec6c8cd9eaca1b72",
-    "MediaGrabber-Companion-v0.12.0-windows-x64.zip": "2a09e82470caa3cb5a452d13d6442683808a8044cb7a9b754b7b28a0b5817866"
+    "Savit-v0.13.0-extension.zip": "8d0499c6c7f8330974900e45e9e000f1b27f38527841f5223eb253be29854e70",
+    "Savit-Companion-v0.13.0-linux-x64.zip": "8a1ba312aba44ddd953335cc7dd5b1d86d1ca401996a0a4ecf2b5912978b2cfe",
+    "Savit-Companion-v0.13.0-windows-x64.zip": "49e7b95b55233e75a10517c56760eab1fa030a093c95f44b26d7650c5392933b"
   }
 }
