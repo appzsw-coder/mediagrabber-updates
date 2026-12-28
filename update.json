@@ -1,15 +1,15 @@
 {
-  "latest": "0.13.0",
-  "date": "2026-12-27",
+  "latest": "0.14.0",
+  "date": "2026-12-28",
   "url": "https://github.com/appzsw-coder/mediagrabber-updates#readme",
   "notes": {
-    "en": "New name Savit; one-button Companion; floating button on 27 social sites; whole playlists; a library that plays and manages files.",
-    "ar": "اسم جديد Savit، وزر واحد للبرنامج المساعد، والزر العائم على 27 موقعًا، وتحميل القوائم كاملة، ومكتبة تشغّل ملفاتك وتديرها."
+    "en": "The floating button works on players that have not started, sound players and embedded ones, and looks past advertisements; 97 of 100 practice sites download.",
+    "ar": "الزر العائم يعمل على المشغّلات قبل أن تبدأ وعلى مشغّلات الصوت والمشغّلات المضمّنة ويتجاوز الإعلانات؛ 97 من 100 موقع تجربة تُحمَّل."
   },
   "minCompanion": "0.4.0",
   "sha256": {
-    "Savit-v0.13.0-extension.zip": "a5656f9476324253edfcdeaac0079cd1ce2e56debd53d11dddd22ae86042a0af",
-    "Savit-Companion-v0.13.0-linux-x64.zip": "8a1ba312aba44ddd953335cc7dd5b1d86d1ca401996a0a4ecf2b5912978b2cfe",
-    "Savit-Companion-v0.13.0-windows-x64.zip": "49e7b95b55233e75a10517c56760eab1fa030a093c95f44b26d7650c5392933b"
+    "Savit-v0.14.0-extension.zip": "c27755b4c8f15a14713e6358df8be9fa8873153f475348219c86795fb6e8ab17",
+    "Savit-Companion-v0.14.0-linux-x64.zip": "9a4a260389611aed40a8ff6e1df539c3959a6b8e2f121d7839553b2739304d92",
+    "Savit-Companion-v0.14.0-windows-x64.zip": "b35dee7c8a4c9da9a2af9c50a2f2f4dfe455abdfb2bb3b982c992ebad54ad33f"
   }
 }
